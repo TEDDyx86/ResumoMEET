@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Modelos do Whisper
+models/
+
+# Resultados de reuniões
+*_resumo.md
